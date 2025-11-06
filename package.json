@@ -1,0 +1,16 @@
+{
+  "name": "datanikso",
+  "version": "1.0.0",
+  "description": "SaaS platform for public data scraping",
+  "main": "index.js",
+  "scripts": {
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm start",
+    "install:all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "setup:db": "cd database && node setup.js"
+  },
+  "keywords": ["saas", "scraping", "data-collection"],
+  "author": "DataNikso Team",
+  "license": "MIT"
+}
+
